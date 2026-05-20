@@ -1,0 +1,43 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: #FCF8F8;
+    font-family: "Geist", sans-serif;
+}
+ul{
+    list-style: none;
+}
+a{
+    text-decoration: none;
+}
+:root {
+  --primary-color: #00CFC8;
+}
+.row{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+.container{
+    width: calc( 100% - 64px) ;
+    margin: auto;
+
+}
+/*********start header section*******************/
+.header{
+    background-color: white;
+    padding: 30px 0px;
+}
+.header ul{
+    gap: 40px;
+}
+.header a{
+    color: #5D5F5F;
+}
+.header .menu{
+    display: none;
+}
+/*********end header section*********************/
