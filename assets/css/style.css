@@ -156,7 +156,7 @@ h1 , h2 , h3 ,h4 , h5 , h6 {
     font-size: 14px;
     line-height: 20px;
 }
-    .project .demo-link{
+.project .demo-link{
     padding: 8px 15px;
 }
 .projects-heading h2{
@@ -168,16 +168,16 @@ h1 , h2 , h3 ,h4 , h5 , h6 {
 }
 }
 @media screen and (min-width: 1260px) and (max-width: 1291px) {
-    .projects .project p{
+.projects .project p{
     font-size: 13px;
     line-height: 15px;
 }
-    .project .demo-link{
+.project .demo-link{
     font-size: 12px;
 }
 }
 @media screen and (max-width: 1259px){
-    .projects .project{
+.projects .project{
     width: calc((100% - 40px) / 3);
 }
 .projects-heading p{
@@ -186,11 +186,11 @@ h1 , h2 , h3 ,h4 , h5 , h6 {
 }
 }
 @media screen and (min-width: 1025px) and (max-width: 1177px) {
-    .projects .project p{
+.projects .project p{
     font-size: 13px;
     line-height: 15px;
 }
-    .project .demo-link{
+.project .demo-link{
     font-size: 12px;
 }
 .projects .project h5{
@@ -203,13 +203,13 @@ h1 , h2 , h3 ,h4 , h5 , h6 {
 }
 }
 @media screen and (max-width: 1024px) {
-    .projects-heading p{
+.projects-heading p{
     width: 100%;
 }
-    .projects .project{
+.projects .project{
     width: calc((100% - 20px) / 2);
 }
-    .project .demo-link{
+.project .demo-link{
     font-size: 12px;
 }
 .container{
@@ -218,21 +218,45 @@ h1 , h2 , h3 ,h4 , h5 , h6 {
 }
 }
 @media screen and (max-width: 777px) {
-    .projects .project{
+.projects .project{
     width: 100%;
 }
 }
 @media screen and (max-width: 570px) {
-    .projects .project p{
+.projects .project p{
     font-size: 13px;
     line-height: 15px;
 }
-    .project .demo-link{
+.project .demo-link{
     padding: 8px 15px;
     font-size: 12px;
 }
 .container{
     width: calc( 100% - 50px) ;
+}
+}
+@media screen and (max-width: 435px) {
+.projects .project p{
+    font-size: 10px;
+}
+.project .demo-link{
+    padding: 8px 15px;
+    font-size: 12px;
+}
+}
+@media screen and (max-width: 395px) {
+.projects-heading h2{
+    font-size: 21px;
+}
+.projects-heading p{
+    font-size: 10px;
+}
+ .project p{
+    font-size: 10px;
+}
+.project .demo-link{
+    padding: 8px 15px;
+    font-size: 12px;
 }
 }
 
