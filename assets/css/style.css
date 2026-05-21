@@ -3,9 +3,18 @@
     padding: 0;
     box-sizing: border-box;
 }
+:root {
+  --primary-color: #00CFC8;
+  --main-font:"Geist", sans-serif;
+  --heading-color: #1C1B1B;
+  --text-color: #444748;
+
+}
 body{
     background-color: #FCF8F8;
-    font-family: "Geist", sans-serif;
+    font-family: var(--main-font);
+    background-color: #E0E3E6;
+    color: var(--text-color);
 }
 ul{
     list-style: none;
@@ -13,31 +22,201 @@ ul{
 a{
     text-decoration: none;
 }
-:root {
-  --primary-color: #00CFC8;
+h1 , h2 , h3 ,h4 , h5 , h6 {
+    color: var(--heading-color);
 }
 .row{
     display: flex;
     flex-wrap: wrap;
-    justify-content: center;
 }
 .container{
-    width: calc( 100% - 64px) ;
+    width: calc( 100% - 300px) ;
     margin: auto;
-
 }
 /*********start header section*******************/
 .header{
     background-color: white;
     padding: 30px 0px;
+    margin-bottom: 2px;
 }
 .header ul{
     gap: 40px;
 }
 .header a{
-    color: #5D5F5F;
+    font-weight: 600;
+    color: var(--text-color);
+}
+.header .page-name{
+    margin-top: -2px;
+    padding-bottom: 5px;
+    border-bottom: #5D5F5F solid ;
 }
 .header .menu{
     display: none;
 }
+@media screen and (min-width: 0) and (max-width: 670px) {
+   .header .menu {
+        display: block;
+    }
+    .header .list {
+        display: none;
+    }
+}
 /*********end header section*********************/
+
+/*********start projects section*********************/
+.projects {
+    padding: 80px 0px;
+    text-transform: capitalize;
+    background-color: #F5F7FA;
+}
+.projects-heading {
+    padding-bottom: 80px;
+}
+.projects-heading h2{
+    font-size: 48px;
+}
+.projects-heading p{
+    color: var(--text-color);
+    padding-top: 14.8px;
+    width: 55%;
+    line-height: 30px;
+}
+.projects .row{
+    gap: 20px;
+}
+.projects .project{
+    width: calc((100% - 60px) / 4);
+    background-color: white;
+    border-radius: 20px;
+}
+.projects .project img{
+    width: 100%;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+}
+.project .language .row{
+    flex-wrap: nowrap;
+    gap: 0px;
+}
+.project-details{
+    padding: 20px;
+}
+.project-details h3{
+    font-size: 32px;
+    padding-bottom: 12px;
+    padding-top: 12px;
+}
+
+.projects .project h5{
+    background-color: #F1EDEC;
+    border-radius: 8px;
+    font-weight: 300;
+    font-size: 8px;
+    margin-right: 8px;
+    padding: 8px;
+    text-transform: uppercase;
+    line-height: 8px;
+    margin-top: 15px;
+    margin-bottom: 12px;
+}
+.project p{
+    line-height: 25px;
+}
+.project a{
+    color: var(--text-color);
+    margin-top: 24px;
+}
+.project a img{
+    display: block;
+}
+.project-links .row{
+    gap: 0;
+}
+.project .demo-link{
+    background-color: #0F172A;
+    border-radius: 8px;
+    color: white;
+    padding: 8px 20px;
+}
+.githup-link{
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    margin-left: auto;
+}
+.projects .project .githup-link img{
+    width: 20px;
+    margin-top:22px;
+}
+@media screen and (min-width: 1260px) and (max-width: 1406px) {
+.projects .project p{
+    font-size: 14px;
+    line-height: 20px;
+}
+    .project .demo-link{
+    padding: 8px 15px;
+}
+}
+@media screen and (min-width: 1260px) and (max-width: 1291px) {
+    .projects .project p{
+    font-size: 13px;
+    line-height: 15px;
+}
+    .project .demo-link{
+    font-size: 12px;
+}
+}
+@media screen and (max-width: 1259px){
+    .projects .project{
+    width: calc((100% - 40px) / 3);
+}
+}
+@media screen and (min-width: 1025px) and (max-width: 1177px) {
+    .projects .project p{
+    font-size: 13px;
+    line-height: 15px;
+}
+    .project .demo-link{
+    font-size: 12px;
+}
+.projects .project h5{
+    margin-top: 10px;
+    margin-bottom: 9px;
+}
+}
+@media screen and (max-width: 1024px) {
+    .projects .project{
+    width: calc((100% - 20px) / 2);
+}
+    .project .demo-link{
+    font-size: 12px;
+}
+}
+@media screen and (max-width: 777px) {
+    .projects .project{
+    width: 100%;
+}
+}
+@media screen and (max-width: 570px) {
+    .projects .project p{
+    font-size: 13px;
+    line-height: 15px;
+}
+    .project .demo-link{
+    padding: 8px 15px;
+    font-size: 12px;
+}
+}
+
+/*********end projects section*********************/
+
+@media only screen and (max-width: 600px) {...}
+
+@media only screen and (min-width: 600px) {...}
+
+@media only screen and (min-width: 768px) {...}
+
+@media only screen and (min-width: 992px) {...}
+
+@media only screen and (min-width: 1200px) {...}
