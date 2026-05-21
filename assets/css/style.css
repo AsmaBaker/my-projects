@@ -8,7 +8,6 @@
   --main-font:"Geist", sans-serif;
   --heading-color: #1C1B1B;
   --text-color: #444748;
-
 }
 body{
     background-color: #FCF8F8;
@@ -54,6 +53,7 @@ h1 , h2 , h3 ,h4 , h5 , h6 {
 .header .menu{
     display: none;
 }
+/******** header sections media *********************/
 @media screen and (min-width: 0) and (max-width: 670px) {
    .header .menu {
         display: block;
@@ -63,7 +63,7 @@ h1 , h2 , h3 ,h4 , h5 , h6 {
     }
 }
 /*********end header section*********************/
-
+/***************************************************/
 /*********start projects section*********************/
 .projects {
     padding: 80px 0px;
@@ -149,6 +149,8 @@ h1 , h2 , h3 ,h4 , h5 , h6 {
     width: 20px;
     margin-top:22px;
 }
+
+/******** projects sections media *********************/
 @media screen and (min-width: 1260px) and (max-width: 1406px) {
 .projects .project p{
     font-size: 14px;
@@ -210,13 +212,4 @@ h1 , h2 , h3 ,h4 , h5 , h6 {
 }
 
 /*********end projects section*********************/
-
-@media only screen and (max-width: 600px) {...}
-
-@media only screen and (min-width: 600px) {...}
-
-@media only screen and (min-width: 768px) {...}
-
-@media only screen and (min-width: 992px) {...}
-
-@media only screen and (min-width: 1200px) {...}
+/**************************************************/
