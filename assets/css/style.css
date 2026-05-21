@@ -71,7 +71,7 @@ h1 , h2 , h3 ,h4 , h5 , h6 {
     background-color: #F5F7FA;
 }
 .projects-heading {
-    padding-bottom: 80px;
+    padding-bottom: 4%;
 }
 .projects-heading h2{
     font-size: 48px;
@@ -159,6 +159,13 @@ h1 , h2 , h3 ,h4 , h5 , h6 {
     .project .demo-link{
     padding: 8px 15px;
 }
+.projects-heading h2{
+    font-size: 42px;
+}
+.projects-heading p{
+    width: 70%;
+    line-height: 25px;
+}
 }
 @media screen and (min-width: 1260px) and (max-width: 1291px) {
     .projects .project p{
@@ -173,6 +180,10 @@ h1 , h2 , h3 ,h4 , h5 , h6 {
     .projects .project{
     width: calc((100% - 40px) / 3);
 }
+.projects-heading p{
+    width: 90%;
+    line-height: 20px;
+}
 }
 @media screen and (min-width: 1025px) and (max-width: 1177px) {
     .projects .project p{
@@ -186,13 +197,24 @@ h1 , h2 , h3 ,h4 , h5 , h6 {
     margin-top: 10px;
     margin-bottom: 9px;
 }
+.container{
+    width: calc( 100% - 200px) ;
+    margin: auto;
+}
 }
 @media screen and (max-width: 1024px) {
+    .projects-heading p{
+    width: 100%;
+}
     .projects .project{
     width: calc((100% - 20px) / 2);
 }
     .project .demo-link{
     font-size: 12px;
+}
+.container{
+    width: calc( 100% - 100px) ;
+    margin: auto;
 }
 }
 @media screen and (max-width: 777px) {
@@ -208,6 +230,9 @@ h1 , h2 , h3 ,h4 , h5 , h6 {
     .project .demo-link{
     padding: 8px 15px;
     font-size: 12px;
+}
+.container{
+    width: calc( 100% - 50px) ;
 }
 }
 
